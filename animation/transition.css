@@ -1,0 +1,31 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+}
+
+
+
+.btn{
+    font-size: 40px;
+    padding: 10px;
+    background-color: rgb(192, 92, 92);
+    border: 10px solid rgb(99, 99, 194);
+    border-radius: 10px;
+    font-weight: 600;
+
+    /* transition-property: transform;
+    transition-duration: 0.3s;
+    transition-timing-function: ease-in-out;
+    transition-delay: 0s; */
+
+    transition: transform 0.3s ease-in-out 0s, background-color 0.3s, color 0.3s;
+}
+
+.btn:hover{
+    transform: translateY(-10px);
+    background-color: rgb(99, 99, 194);
+    color: white;
+}
